@@ -33,13 +33,18 @@ export default {
         'xl': '40px',
       },
       animation: {
-        'pulse-slow': 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        'scan': 'scan 2s ease-in-out infinite',
+        'pulse-border': 'pulse-border 2s infinite',
+        'scan': 'scan 3s ease-in-out infinite',
       },
       keyframes: {
-        scan: {
-          '0%, 100%': { transform: 'translateY(-100%)', opacity: '0' },
-          '50%': { transform: 'translateY(0)', opacity: '1' },
+        'pulse-border': {
+          '0%, 100%': { borderColor: 'hsl(210, 100%, 50%)' },
+          '50%': { borderColor: 'hsl(210, 100%, 70%)' },
+        },
+        'scan': {
+          '0%': { transform: 'translateY(-100%)' },
+          '50%': { transform: 'translateY(100%)' },
+          '100%': { transform: 'translateY(-100%)' },
         }
       }
     },
